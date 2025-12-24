@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <div class="min-h-screen flex items-center justify-center px-4">
+    <div class="bg-white rounded-lg shadow-lg flex flex-col md:flex-row w-full max-w-4xl overflow-hidden">
+
+      <!-- Panel imagen -->
+      <aside class="bg-gray-900 text-white p-8 md:w-1/2 flex flex-col justify-center">
+        <h1 class="text-3xl font-bold mb-2">MI CV</h1>
+        <p class="text-gray-300">
+          Accede a tu cuenta rápidamente
+        </p>
+      </aside>
+
+      <!-- Panel formulario -->
+      <main class="p-8 md:w-1/2">
+        <form id="loginForm" novalidate>
+
+          <h2 class="text-2xl font-bold mb-2">Iniciar sesión</h2>
+          <p class="text-sm text-gray-600 mb-6">
+            Introduce tu usuario y contraseña para acceder.
+          </p>
+
+          <!-- Email -->
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-1" for="email">
+              Correo o usuario
+            </label>
+            <input
+              class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              type="email"
+              id="email"
+              placeholder="josuer@email.com">
+          </div>
+
+          <!-- Password -->
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-1" for="password">
+              Contraseña
+            </label>
+            <div class="flex">
+              <input
+                class="w-full border rounded-l p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                type="password"
+                id="password"
+                placeholder="••••••">
+              <button
+                type="button"
+                id="toggle-pass"
+                class="bg-gray-200 px-3 text-sm rounded-r hover:bg-gray-300">
+                Mostrar
+              </button>
+            </div>
+          </div>
+
+          <!-- Recordarme -->
+          <div class="flex justify-between items-center mb-6 text-sm">
+            <label class="flex items-center gap-2">
+              <input type="checkbox">
+              Recordarme
+            </label>
+            <a href="#" class="text-blue-600 hover:underline">
+              ¿Olvidaste tu contraseña?
+            </a>
+          </div>
+
+          <!-- Botón -->
+          <button
+            type="submit"
+            class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition">
+            Entrar
+          </button>
+
+          <!-- Registro -->
+          <p class="text-center text-sm text-gray-600 mt-6">
+            ¿No tienes cuenta?
+            <a href="register.html" class="text-blue-600 hover:underline">
+              Regístrate
+            </a>
+          </p>
+
+        </form>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
